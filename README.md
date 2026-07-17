@@ -1,6 +1,6 @@
 # WiFi CSI and Indoor Localization
 
-## Why I loved this task
+## Why I enjoyed this challenge
 
 I found this task genuinely exciting because WiFi CSI is not just another wireless communication metric. 
 
